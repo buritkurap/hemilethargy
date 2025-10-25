@@ -1,0 +1,25 @@
+{
+    "name": "Shawn Patrick",
+    "age": 32,
+    "address": {
+        "street": "Holt Valleys",
+        "city": "Glennfurt",
+        "state": "North Carolina",
+        "zip": "69339"
+    },
+    "contact": {
+        "phone": "001-529-676-1688x086",
+        "servicePhone": "800351498"
+    },
+    "birthday": "1993-23-03",
+    "ip": "35.2.192.218",
+    "foo": "bar",
+    "profile": {
+        "about": "Our experience whom assume door camera south piece. Move hair score speech forward. Us technology these day.",
+        "bio": "Market scene maintain remain process professor. World inside tree attorney modern pick. Center sense the during country all. Through next both PM site."
+    },
+    "currency": [
+        "ANG",
+        "Netherlands Antillean guilder"
+    ]
+}
