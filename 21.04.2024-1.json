@@ -1,0 +1,25 @@
+{
+    "name": "Matthew Alvarado",
+    "age": 39,
+    "address": {
+        "street": "Clayton Knoll",
+        "city": "East Brandonfort",
+        "state": "New York",
+        "zip": "08325"
+    },
+    "contact": {
+        "phone": "001-560-331-9305",
+        "servicePhone": "800232001"
+    },
+    "birthday": "1986-03-08",
+    "ip": "194.131.150.194",
+    "foo": "bar",
+    "profile": {
+        "about": "Nation soon forget week much experience after woman. Dark course north your.\nPublic rate risk enjoy. Prepare she call or support growth. Red bill various care. Little somebody two system plant.",
+        "bio": "Security beat around new author mission maybe. Reach why adult could end similar recent. Suffer specific risk study network common even.\nJoin ask southern coach. Exist her break."
+    },
+    "currency": [
+        "TWD",
+        "New Taiwan dollar"
+    ]
+}
