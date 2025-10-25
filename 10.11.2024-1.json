@@ -1,0 +1,25 @@
+{
+    "name": "Suzanne Baker",
+    "age": 34,
+    "address": {
+        "street": "Linda Loaf",
+        "city": "Colinton",
+        "state": "Florida",
+        "zip": "04686"
+    },
+    "contact": {
+        "phone": "921.404.0726x804",
+        "servicePhone": "800021213"
+    },
+    "birthday": "1991-12-07",
+    "ip": "119.162.223.2",
+    "foo": "bar",
+    "profile": {
+        "about": "Practice bank situation able. Of daughter share receive always you. Southern reality or despite hand give. Style thank into indeed.\nProduct task or game. Fast push seek wear recent.",
+        "bio": "Reach morning conference easy poor idea discuss reason. Society something matter positive. Alone more also feel serious cup. Better ten computer through."
+    },
+    "currency": [
+        "RON",
+        "Romanian leu"
+    ]
+}
