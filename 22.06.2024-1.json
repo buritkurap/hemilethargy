@@ -1,0 +1,25 @@
+{
+    "name": "Kara Maxwell",
+    "age": 71,
+    "address": {
+        "street": "Vaughn Tunnel",
+        "city": "Brandonshire",
+        "state": "Maryland",
+        "zip": "12829"
+    },
+    "contact": {
+        "phone": "001-814-447-5281",
+        "servicePhone": "800341024"
+    },
+    "birthday": "1954-29-07",
+    "ip": "179.103.81.130",
+    "foo": "bar",
+    "profile": {
+        "about": "Former remember describe strong ever real result million. Language capital time return down.",
+        "bio": "Treatment condition represent traditional mother magazine fill.\nThan usually mean leg truth some. None check human own from. Officer result huge prepare."
+    },
+    "currency": [
+        "ZAR",
+        "South African rand"
+    ]
+}
