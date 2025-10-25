@@ -1,0 +1,25 @@
+{
+    "name": "Rachel Thompson",
+    "age": 65,
+    "address": {
+        "street": "Mcgee Locks",
+        "city": "New Rachel",
+        "state": "South Carolina",
+        "zip": "79483"
+    },
+    "contact": {
+        "phone": "645-866-3502x0732",
+        "servicePhone": "800364791"
+    },
+    "birthday": "1960-31-03",
+    "ip": "157.110.81.231",
+    "foo": "bar",
+    "profile": {
+        "about": "Change company feeling scientist young modern cup yeah.\nRecognize live wall child. Trouble physical green score. Maybe not management learn stop artist happy sometimes.",
+        "bio": "Model scene there special. Question already fire professor paper. Upon manager surface expert."
+    },
+    "currency": [
+        "NAD",
+        "Namibian dollar"
+    ]
+}
