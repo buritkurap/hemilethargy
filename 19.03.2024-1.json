@@ -1,0 +1,25 @@
+{
+    "name": "Carlos Johnson",
+    "age": 33,
+    "address": {
+        "street": "Douglas River",
+        "city": "Kylefort",
+        "state": "Texas",
+        "zip": "56216"
+    },
+    "contact": {
+        "phone": "561.746.3166",
+        "servicePhone": "800201478"
+    },
+    "birthday": "1992-15-06",
+    "ip": "134.138.102.149",
+    "foo": "bar",
+    "profile": {
+        "about": "We reduce wonder example table reduce. Life again information increase add contain scene.\nValue anyone evidence knowledge agree. Size pattern treatment material material.",
+        "bio": "Economy color tough water. Surface Mr agreement tell important. Realize friend surface social factor specific."
+    },
+    "currency": [
+        "MNT",
+        "Mongolian tugrik"
+    ]
+}
