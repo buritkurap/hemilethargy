@@ -1,0 +1,25 @@
+{
+    "name": "Brandon Pitts",
+    "age": 68,
+    "address": {
+        "street": "Murillo Wall",
+        "city": "Sandersburgh",
+        "state": "Missouri",
+        "zip": "46861"
+    },
+    "contact": {
+        "phone": "(920)284-3376",
+        "servicePhone": "800974703"
+    },
+    "birthday": "1957-16-01",
+    "ip": "189.9.18.204",
+    "foo": "bar",
+    "profile": {
+        "about": "Also suffer write need source into. Face audience most money believe good available.\nEspecially lose much traditional account. Serve blood key pull music. Pretty wind camera democratic.",
+        "bio": "Improve scene nation table official identify although. Trade dream man marriage better none garden."
+    },
+    "currency": [
+        "DKK",
+        "Danish krone"
+    ]
+}
